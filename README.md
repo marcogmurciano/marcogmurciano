@@ -56,4 +56,4 @@ Web development, programming education, end-to-end project delivery.
 
 ---
 
-*For detailed information, see my [CV](CV_Marco_Garcia_v2.md)*
+*For detailed information, see my [CV](CV_Marco_Garcia.md)*
